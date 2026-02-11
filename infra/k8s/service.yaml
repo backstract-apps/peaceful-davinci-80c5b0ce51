@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: peaceful-davinci-80c5b0ce51-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: peaceful-davinci-80c5b0ce51
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
